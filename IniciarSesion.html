@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Iniciar sesión</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #4b6cb7, #182848);
+      font-family: Arial, sans-serif;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      width: 320px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    input, button {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+    input {
+      background: rgba(255,255,255,0.8);
+    }
+    button {
+      background: #4b6cb7;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #3557a0;
+    }
+    a { color: #aeefff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Iniciar sesión</h2>
+    <form action="IniciarSesion.php" method="POST">
+      <input type="text" name="usuario" placeholder="Usuario" required>
+      <input type="password" name="password" placeholder="Contraseña" required>
+      <button type="submit">Iniciar Sesión</button>
+      <p>¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+       <p><a href="RecuperarContra.html">¿Olvidaste tu contraseña?</a></p>
+    </form>
+  </div>
+</body>
+</html>
